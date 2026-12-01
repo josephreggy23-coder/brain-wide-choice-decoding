@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Decision Geometry: read track" width="100%"></p>
+
 # Decision Geometry
 
 **Real-data computational neuroscience with IBL Neuropixels recordings**

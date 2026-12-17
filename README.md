@@ -199,8 +199,8 @@ consistent across time and regions.
 ## Reproduce the analysis
 
 ```powershell
-git clone https://github.com/josephreggy23-coder/IBL-Brain-Wide-Map.git
-cd IBL-Brain-Wide-Map
+git clone https://github.com/josephreggy23-coder/brain-wide-choice-decoding.git
+cd brain-wide-choice-decoding
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -e ".[dev]"

@@ -19,6 +19,7 @@ profile-readme/
 # Linter / type-checker caches
 .ruff_cache/
 .mypy_cache/
+.dmypy.json
 
 # OS / editor
 .DS_Store

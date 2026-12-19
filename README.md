@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Cross-Temporal Choice Decoding in Brain-Wide Neuropixels Recordings" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # Decision Geometry
 
 **Real-data computational neuroscience with IBL Neuropixels recordings**

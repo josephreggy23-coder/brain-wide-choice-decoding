@@ -218,7 +218,7 @@ Useful options:
 decision-geometry --force-stream
 
 # Run a smaller population or change temporal resolution
-decision-geometry --max-units 64 --bin-size 0.05
+decision-geometry --max-units 64 --bin-size 0.025
 
 # Record a different deterministic cross-validation split in the summary
 decision-geometry --seed 42

@@ -234,6 +234,8 @@ The JSON summary records the selected `random_seed`, `bin_size_s`, and
 `max_units_requested`, making the data-derived metrics and analysis settings
 explicit when results are compared.
 
+The defaults are `--bin-size 0.05`, `--max-units 96`, and `--seed 7`.
+
 `--max-units` must be a positive integer. When a limit is requested, eligible
 units are ranked by presence ratio and firing rate before the top units are
 used, so smaller exploratory runs remain deterministic.

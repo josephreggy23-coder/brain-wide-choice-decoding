@@ -21,6 +21,7 @@ def run_pipeline(
     max_units: int | None = 96,
     seed: int = 7,
 ) -> dict:
+    """Load the session, run every analysis, save the results and return the summary."""
     dataset = load_population(
         cache_path,
         force_stream=force_stream,

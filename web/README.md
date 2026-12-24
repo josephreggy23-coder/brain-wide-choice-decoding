@@ -12,7 +12,8 @@ npm install
 npm run dev
 ```
 
-The explorer data is generated from the repository root:
+The explorer data is generated from the repository root. Run `decision-geometry`
+once first, because the export reads the session cache that it creates:
 
 ```powershell
 .\.venv\Scripts\python scripts\export_web_payload.py

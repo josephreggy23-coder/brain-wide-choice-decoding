@@ -163,12 +163,14 @@ def cross_temporal_decode(
 
 
 def _standardize(rates: np.ndarray) -> np.ndarray:
+    """Z-score each unit across trials and time, leaving near-constant units unscaled."""
     mean = rates.mean(axis=(0, 2), keepdims=True)
     std = rates.std(axis=(0, 2), keepdims=True)
     return (rates - mean) / np.where(std < 1e-6, 1.0, std)
 
 
 def _pca_trajectories(rates: np.ndarray, choice: np.ndarray):
+    """Project each choice's mean activity onto the first three principal components."""
     standardized = _standardize(rates)
     flat = standardized.transpose(0, 2, 1).reshape(-1, standardized.shape[1])
     pca = PCA(n_components=3, random_state=7).fit(flat)

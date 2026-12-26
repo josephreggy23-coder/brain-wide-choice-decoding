@@ -153,11 +153,13 @@ class PopulationDataset:
 
 
 def _read_column(table, name: str, dtype=None) -> np.ndarray:
+    """Read one NWB table column into memory, optionally casting its dtype."""
     values = np.asarray(table[name].data[:])
     return values.astype(dtype) if dtype is not None else values
 
 
 def _resolve_download_url() -> str:
+    """Follow the DANDI redirect and return the final URL of the pinned asset."""
     response = requests.get(
         f"{DANDI_API}/assets/{ASSET_ID}/download/",
         allow_redirects=True,
@@ -306,6 +308,7 @@ def load_population(
 
 
 def provenance() -> dict[str, str]:
+    """Return the pinned DANDI identifiers of the analyzed session."""
     return {
         "dandiset": DANDISET_ID,
         "version": DANDISET_VERSION,
